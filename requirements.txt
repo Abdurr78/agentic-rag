@@ -1,0 +1,15 @@
+streamlit>=1.40
+langgraph>=0.2,<1
+langchain-core>=0.3,<1
+langchain-community>=0.3,<0.4
+langchain-ollama>=0.2,<1
+langchain-text-splitters>=0.3,<1
+qdrant-client>=1.12
+fastembed>=0.4
+flashrank>=0.2.9
+docling>=2.15
+opencv-python-headless
+pillow
+numpy
+pandas
+ragas>=0.2.10,<0.3

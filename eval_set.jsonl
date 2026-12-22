@@ -1,0 +1,3 @@
+{"question": "REPLACE: a fact stated in your text", "ground_truth": "REPLACE: the correct answer"}
+{"question": "REPLACE: a value from a table", "ground_truth": "REPLACE"}
+{"question": "REPLACE: which step follows X in your flowchart?", "ground_truth": "REPLACE"}
